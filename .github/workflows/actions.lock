@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/actions-lock.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/auto-assign-pr.yml':
-        - 'toshimaru/auto-author-assign@v3.1.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/deploy-pages.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
@@ -14,7 +14,9 @@ workflows:
         - 'actions/upload-pages-artifact@v5.0.1'
     '.github/workflows/github-projects.yml':
         - 'actions/add-to-project@v2.0.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/label.yml':
+        - 'actions/github-script@v9.0.0'
         - 'actions/labeler@v7.0.0'
     '.github/workflows/release-please.yml':
         - 'googleapis/release-please-action@v5.0.4'
@@ -43,6 +45,11 @@ dependencies:
         commit: 'sha1-368f82528645a54fb793d4d04e342629a3f51346'
         owner_id: 44036562
         repo_id: 438112499
+    'actions/github-script@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
+        owner_id: 44036562
+        repo_id: 205262760
     'actions/labeler@v7.0.0':
         ref: 'v7.0.0'
         commit: 'sha1-bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13'
@@ -75,8 +82,3 @@ dependencies:
         commit: 'sha1-7e8dda5d5ae3087670f9094b9724a9a091fc3ba1'
         owner_id: 17570430
         repo_id: 514211267
-    'toshimaru/auto-author-assign@v3.1.1':
-        ref: 'v3.1.1'
-        commit: 'sha1-415448809ea5ba0e171b251632720b009df3d8d6'
-        owner_id: 803398
-        repo_id: 255515795
